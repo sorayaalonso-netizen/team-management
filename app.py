@@ -1,6 +1,10 @@
 
 import streamlit as st
 
+from components.sidebar import render_sidebar
+from components.header import render_header
+from components.calendar import render_calendar
+
 # Page configuration
 st.set_page_config(
     page_title="Team Management",
@@ -8,25 +12,37 @@ st.set_page_config(
     layout="wide"
 )
 
-# Application title
-st.title("Team Management")
 
-# Navigation menu
-section = st.sidebar.radio(
-    "Navigation",
-    ["Calendar", "My Profile", "Administration"],
-    index=0
-)
+# Load custom CSS
+def load_css():
+    with open("styles/main.css", encoding="utf-8") as file:
+        css = file.read()
 
-# Display selected section
+    st.markdown(
+        f"<style>{css}</style>",
+        unsafe_allow_html=True
+    )
+
+
+load_css()
+
+
+# Application navigation
+section = render_sidebar()
+
+
+# Page content
 if section == "Calendar":
-    st.header("Calendar")
-    st.write("Team schedules, holidays and shifts.")
+    render_calendar()
 
 elif section == "My Profile":
-    st.header("My Profile")
-    st.write("Your personal information and requests.")
+    render_header(
+        "My Profile",
+        "Manage your personal information and requests."
+    )
 
 elif section == "Administration":
-    st.header("Administration")
-    st.write("Team management and pending requests.")
+    render_header(
+        "Administration",
+        "Manage employees, teams and schedules."
+    )

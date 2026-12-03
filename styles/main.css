@@ -1,0 +1,96 @@
+
+:root {
+    --primary: #6B8FA8;
+    --primary-light: #EAF0F5;
+
+    --background: #F5F7FA;
+    --surface: #FFFFFF;
+
+    --text-primary: #263445;
+    --text-secondary: #718096;
+
+    --border: #DCE5EC;
+
+    --success: #E7F0EB;
+    --warning: #F9F1DF;
+    --danger: #F6E6E6;
+}
+
+/* General application styles */
+
+.stApp {
+    background-color: var(--background);
+    color: var(--text-primary);
+    font-family: "Inter", sans-serif;
+}
+
+/* Main content */
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1440px;
+}
+
+/* Headings */
+
+h1, h2, h3 {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+/* Paragraphs */
+
+p {
+    color: var(--text-primary);
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background-color: var(--surface);
+    border-right: 1px solid var(--border);
+}
+
+/* Sidebar content */
+
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
+    color: var(--text-primary);
+}
+
+/* Sidebar navigation labels */
+
+[data-testid="stSidebar"] label {
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+/* Sidebar radio buttons */
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 0.5rem;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    background-color: transparent;
+    border-radius: 8px;
+    padding: 0.5rem 0.75rem;
+}
+
+/* Sidebar hover */
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background-color: var(--primary-light);
+}
+
+/* Selected navigation item */
+
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+    background-color: var(--primary-light);
+    border-radius: 8px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) p {
+    color: var(--primary);
+    font-weight: 600;
+}
