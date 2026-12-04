@@ -14,6 +14,9 @@
     --success: #E7F0EB;
     --warning: #F9F1DF;
     --danger: #F6E6E6;
+
+    --vacation-partial: #FFF2CC;
+    --vacation-full: #F6DADA;
 }
 
 /* General application styles */
@@ -93,4 +96,8 @@ p {
 [data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) p {
     color: var(--primary);
     font-weight: 600;
+}
+/* Hide heading anchor links */
+[data-testid="stHeaderActionElements"] {
+    display: none;
 }
