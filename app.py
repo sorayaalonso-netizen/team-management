@@ -5,6 +5,7 @@ from components.sidebar import render_sidebar
 from components.header import render_header
 from components.calendar import render_calendar
 from components.profile import render_profile
+from components.administration import render_administration
 
 # Page configuration
 st.set_page_config(
@@ -40,7 +41,4 @@ elif section == "My Profile":
     render_profile()
 
 elif section == "Administration":
-    render_header(
-        "Administration",
-        "Manage employees, teams and schedules."
-    )
+    render_administration()

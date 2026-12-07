@@ -121,3 +121,19 @@ p {
     background-color: #F6E6E6;
     color: #A45D5D;
 }
+
+/* Save changes button - enabled */
+div.stButton > button[kind="primary"] {
+    background-color: var(--primary);
+    color: white;
+    border: 1px solid var(--primary);
+    font-weight: 600;
+}
+
+/* Save changes button - disabled */
+div.stButton > button:disabled {
+    background-color: #E5E9ED;
+    color: #A0AAB4;
+    border: 1px solid #E5E9ED;
+    cursor: not-allowed;
+}
