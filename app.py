@@ -4,6 +4,7 @@ import streamlit as st
 from components.sidebar import render_sidebar
 from components.header import render_header
 from components.calendar import render_calendar
+from components.profile import render_profile
 
 # Page configuration
 st.set_page_config(
@@ -36,10 +37,7 @@ if section == "Calendar":
     render_calendar()
 
 elif section == "My Profile":
-    render_header(
-        "My Profile",
-        "Manage your personal information and requests."
-    )
+    render_profile()
 
 elif section == "Administration":
     render_header(

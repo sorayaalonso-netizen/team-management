@@ -101,3 +101,23 @@ p {
 [data-testid="stHeaderActionElements"] {
     display: none;
 }
+
+/* Notification badges */
+.notification-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-right: 6px;
+}
+
+.notification-badge.approved {
+    background-color: #E7F0EB;
+    color: #527A63;
+}
+
+.notification-badge.rejected {
+    background-color: #F6E6E6;
+    color: #A45D5D;
+}
