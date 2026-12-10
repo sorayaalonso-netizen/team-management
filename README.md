@@ -18,7 +18,7 @@ This project is being developed as a practical learning experience, focusing on 
 
 - **Calendar:** Team schedules, vacation planning, on-call rotations and monitoring schedules.
 - **My Profile:** Employee information and personal scheduling details.
-- **Requests:** Vacation and schedule change requests.
+  - **Requests:** Vacation and schedule change requests.
 - **Administration:** Employee, team and schedule management.
 
 ## Development Status
